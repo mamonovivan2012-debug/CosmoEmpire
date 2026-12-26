@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: space-empire-bot
+    env: docker
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: 9232424904:AAEtFbiXhGGNPFOMT0fNNCZzllQNgKZc1Lo
+        sync: false
+      - key: DB_PATH
+        value: /tmp/game.db
